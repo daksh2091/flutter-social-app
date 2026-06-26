@@ -32,7 +32,7 @@ dependencies:
     sdk: flutter
   flutter_animate: ^4.5.2
   flutter_bloc: ^8.1.6
-  flutter_gen: any
+  flutter_gen: 5.14.1
   flutter_localizations:
     sdk: flutter
   flutter_markdown: ^0.7.4+3
@@ -50,7 +50,7 @@ dependencies:
   intl: ^0.20.2
   inview_notifier_list: ^3.0.0
   json_annotation: ^4.9.0
-  lottie: ^3.2.0
+  lottie: ^3.4.0
   notifications_repository:
     path: packages/notifications_repository
   ogp_data_extract: ^0.1.5
@@ -67,8 +67,8 @@ dependencies:
     path: packages/search_repository
   shared:
     path: packages/shared
-  slang: ^3.32.0
-  slang_flutter: ^3.32.0
+  slang: ^4.16.0
+  slang_flutter: ^4.16.0
   sliver_tools: ^0.2.12
   stories_editor:
     path: packages/stories_editor
@@ -86,12 +86,12 @@ dependencies:
 
 dev_dependencies:
   bloc_test: ^9.1.7
-  build_runner: ^2.4.13
+  build_runner: ^2.15.0
   flutter_test:
     sdk: flutter
-  json_serializable: ^6.8.0
+  json_serializable: ^6.11.4
   mocktail: ^1.0.4
-  slang_build_runner: ^3.32.0
+  slang_build_runner: ^4.16.0
   very_good_analysis: ^6.0.0
 
 flutter:
