@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1060281127836",
+    "project_id": "flutter-instagram-clone-2c4ec",
+    "storage_bucket": "flutter-instagram-clone-2c4ec.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1060281127836:android:e53c606943b84ae15a2e59",
+        "android_client_info": {
+          "package_name": "com.gambley1.flutter_instagram_clone"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1060281127836-q0lheu569au0oi8hep4a5tvqua4eoo0g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUVrD_pXi7tsWAws_l5zeyXzXshYw5w3M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1060281127836-q0lheu569au0oi8hep4a5tvqua4eoo0g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
